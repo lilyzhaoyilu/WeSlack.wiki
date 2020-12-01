@@ -7,5 +7,5 @@ WeSlack, a Slack clone, is a communication platform that supports different comm
 * [MVP List :pencil2:](https://github.com/lilyzhaoyilu/WeSlack/wiki/MVP-List)
 * [Schema :open_file_folder:](https://github.com/lilyzhaoyilu/WeSlack/wiki/Schema)
 * [Sample State :meat_on_bone:](https://github.com/lilyzhaoyilu/WeSlack/wiki/Sample-State)
-* [Frontend routes and components :bullettrain_front:](https://github.com/lilyzhaoyilu/WeSlack/wiki/Frontend-routes-and-components)
+* [Frontend routes and components :newspaper:](https://github.com/lilyzhaoyilu/WeSlack/wiki/Frontend-routes-and-components)
 * [Backend routes :station:](https://github.com/lilyzhaoyilu/WeSlack/wiki/Backend-routes)
