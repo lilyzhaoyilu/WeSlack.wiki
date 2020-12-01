@@ -1,6 +1,4 @@
-## WeSlack Design Document
 
-WeSlack Live(not live yet)
 
 * Live chat
 * Channels
