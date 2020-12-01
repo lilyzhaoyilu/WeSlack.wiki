@@ -1,10 +1,10 @@
 Welcome to the WeSlack wiki!
 
-## WeSlack Live (not yet)
+ **WeSlack Live (not yet)**
 
-## Design Documents
+# Design Documents
 * [MVP List :pencil2:](https://github.com/lilyzhaoyilu/WeSlack/wiki/MVP-List)
-* Schema
-* Sample State
-* Frontend routes and components
-* Backend routes
+* Schema :open_file_folder:
+* Sample State:meat_on_bone:
+* Frontend routes and components:bullettrain_front:
+* Backend routes:station:
