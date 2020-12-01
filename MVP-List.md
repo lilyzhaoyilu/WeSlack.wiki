@@ -8,25 +8,26 @@ WeSlack, a Slack clone, is a communication platform that supports different comm
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
 
-#### 3. Channels(12/11/2020, 2 days)
+#### 3. Channels(12/11/2020, 2 days) (CRUD on messages)
 * Users send and see messages in a channel
 * Users can choose which channels to send messages to
 * other users will see the messages too
 * log-in and out will not impact the message 
 * Different users have different access to different channels (channel access-controlled)
-* cannot delete messages
+* users can delete & edit messages that they own
 
-#### 4. DM(12/13/2020, 2 days)
+
+#### 4. DM (12/13/2020, 2 days)
 * Users can send message to another user by clicking on other users' profiles
 
 #### 5.Live Chat (12/15/2020, 2 days)
 * Users can send live chat to other users 
 ? Not sure what is the difference btw this & DM
 
-#### 6.multi person DM(12/17/2020, 2 days)
+#### 6.multi person DM (12/17/2020, 1 day)
 * Multi person DM
 
-#### 7. Final UI & CSS & Touch Up?
+#### 7. Final UI & CSS & Touch Up, Production ReadMe (12/18/2020, 1 day)
 
 ### General Todos
 * Live chat
