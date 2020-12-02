@@ -10,13 +10,6 @@ entities: {
     imgUrl: "./server default"
     },
 
-      <!-- 25: {
-      id: 25,
-      email:"leothecutestcorgi@corgi.cn",
-      username: "cuteleo",
-      displayedName:"LeoTheCorgi",
-      imgUrl: "https://avatars3.githubusercontent.com/u/15875068?s=460&u=b182eb23d3eaebcaf2654b0d3e76e2bd48a831ed&v=4"
-      } -->
 
     },
     channels: {
