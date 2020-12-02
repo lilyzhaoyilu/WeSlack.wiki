@@ -43,16 +43,20 @@ entities: {
     authorId: 25,
     receiverId: 11,
     }
-  },
-  ui: {
+  }
+},
+
+ui: {
     loading: true/false,
     modal: true/false
-  },
-  errors: {
+},
+
+errors: {
     login: ["Invalid credientials"],
     channelmessages: ["message cannot be blank"],
     directmessages: ["message cannot be blank"],
-  },
-  session: { currentUserId: 11 }
+},
+  
+session: { currentUserId: 11 }
 }
 ```
