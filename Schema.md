@@ -28,7 +28,7 @@ note: channels are for channel messages
 | updated_at    	| datetime  	| not null                       	|
 * index on `author_id` references `users`
 
-## `channelmessages`
+## `channel_messages`
 note: messages among users
 | column name   	| data type 	| details                        	|
 |---------------	|-----------	|--------------------------------	|
@@ -40,7 +40,7 @@ note: messages among users
 * index on `author_id` and `receiver_id` references `users`
 
 
-## `directmessages`
+## `direct_messages`
 note: messages among users
 | column name   	| data type 	| details                        	|
 |---------------	|-----------	|--------------------------------	|
