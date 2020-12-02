@@ -26,7 +26,7 @@ note: channels are for channel messages
 | member_id        	| integer   	| not null, indexed, foreign key 	|
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
-*`member_id` references `users`
+* `member_id` references `users`
 
 ## `channel_messages`
 note: messages among users
