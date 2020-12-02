@@ -1,7 +1,7 @@
 ```JavaScript
 {
 entities: {
-    users: {
+  users: {
     11: {
     id: 11,
     email:"bigbossu@qq.com"
@@ -9,23 +9,22 @@ entities: {
     displayedName:"BigBoss",
     imgUrl: "./server default"
     },
-
-
-    },
-    channels: {
+  },
+  channels: {
     1: {
     id: 1,
     channelName: "BayAreaCorgiGroup",
     member_id: 11,25,1,16,18,20
     }
-    },
-    channelmessages: {
+  },
+  channelmessages: {
     1: {
     id: 1,
     body: "Hi Everyone welcome to the group! Super happy to have you here!~",
     author_id: 11
-    }},
-    directmessages: {
+    }
+  },
+  directmessages: {
     1: {
     id: 1,
     body: "I am hungry, can I have some treats",
@@ -44,16 +43,16 @@ entities: {
     authorId: 25,
     receiverId: 11,
     }
-    },
-    ui: {
+  },
+  ui: {
     loading: true/false,
     modal: true/false
-    },
-    errors: {
+  },
+  errors: {
     login: ["Invalid credientials"],
     channelmessages: ["message cannot be blank"],
     directmessages: ["message cannot be blank"],
-    },
-    session: { currentUserId: 11 }
+  },
+  session: { currentUserId: 11 }
 }
 ```
