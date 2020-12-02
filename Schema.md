@@ -26,7 +26,7 @@ note: channels are for channel messages
 | member_id        	| integer   	| not null, indexed, foreign key 	|
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
-* index on `author_id` references `users`
+*`member_id` references `users`
 
 ## `channel_messages`
 note: messages among users
@@ -37,7 +37,8 @@ note: messages among users
 | author_id     	| integer   	| not null, indexed, foreign key 	| 
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
-* index on `author_id` and `receiver_id` references `users`
+* index on `author_id` 
+* `author_id` references `users`
 
 
 ## `direct_messages`
@@ -50,4 +51,5 @@ note: messages among users
 | receiver_id     	| integer   	| not null, indexed, foreign keys, [] 	| 
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
-* index on `author_id` and `receiver_id` references `users`
+* index on `author_id` and `receiver_id`
+* `author_id` and `receiver_id` refer to `users`
