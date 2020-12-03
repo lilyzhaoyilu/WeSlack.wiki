@@ -3,8 +3,9 @@
 * `/login`
   * `SessionForm`
 * `/signup`
-  * `SessionForm`
-*`/client`
+  * `SessionForm`   
+* `/client`
   * `channel`
-*`/users/:userId`
-  *`Profile`
+* `users`  
+  * `/users/:userId`  
+  * `Profile`  
