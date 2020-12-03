@@ -34,6 +34,7 @@ note: messages among users
 |---------------	|-----------	|--------------------------------	|
 | id            	| integer   	| not null, primary key          	|
 | body          	| text      	| not null                       	|
+| chanel_id     	| integer   	| not null, indexed, foreign key 	| 
 | author_id     	| integer   	| not null, indexed, foreign key 	| 
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
