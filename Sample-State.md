@@ -14,14 +14,15 @@ entities: {
     1: {
     id: 1,
     channelName: "BayAreaCorgiGroup",
-    member_id: 11,25,1,16,18,20
+    memberId: 11,25,1,16,18,20
     }
   },
   channelmessages: {
     1: {
     id: 1,
+    channelId: 1,
     body: "Hi Everyone welcome to the group! Super happy to have you here!~",
-    author_id: 11
+    authorId: 11
     }
   },
   directmessages: {
