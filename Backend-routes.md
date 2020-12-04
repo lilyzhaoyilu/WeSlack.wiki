@@ -8,9 +8,15 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `messages`
-* `GET /api/messages` - returns relevant messages (filtered by data/params)
-* `GET /api/messages/:id` - returns messages
-* `POST /api/chirps` - creates a message
-* `PATCH /api/messags/:id` - edit a message
-* `DELETE /api/chirps/:id` - remove a message
+### `directMessages`
+* `GET /api/dmessages` - returns relevant messages (filtered by data/params)
+* `GET /api/dmessage/:id` - returns messages
+* `POST /api/dmessages` - creates a message
+* `PATCH /api/messages/:id` - edit a message
+* `DELETE /api/messages/:id` - remove a message
+### `channels`
+* `GET /api/channels` - returns relevant messages (filtered by data/params)
+* `GET /api/channels/cMessage/:id` - returns messages
+* `POST /api/channels/cMessage/:id` - creates a message
+* `PATCH /api/channels/cMessage/:id` - edit a message
+* `DELETE /api/channels/cMessage/:id` - remove a message
