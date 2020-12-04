@@ -23,6 +23,7 @@ note: channels are for channel messages
 |---------------	|-----------	|--------------------------------	|
 | id            	| integer   	| not null, primary key          	|
 | channel_name          | text      	| not null                       	|
+| message_id     	| integer   	| not null, indexed, foreign key, maybe[]| 
 | member_id        	| integer   	| not null, indexed, foreign key 	|
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
@@ -32,9 +33,8 @@ note: channels are for channel messages
 note: messages among users
 | column name   	| data type 	| details                        	|
 |---------------	|-----------	|--------------------------------	|
-| id            	| integer   	| not null, primary key          	|
+| id            	| integer   	| not null, primary key, indexed        |
 | body          	| text      	| not null                       	|
-| chanel_id     	| integer   	| not null, indexed, foreign key 	| 
 | author_id     	| integer   	| not null, indexed, foreign key 	| 
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
