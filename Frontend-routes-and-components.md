@@ -4,8 +4,10 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`   
-* `/client`
-  * `channel`
+* `/channels`
+  * `channelMessages`
+* `/direcctMessages`
+  * `directMessages`
 * `users`  
   * `/users/:userId`  
   * `Profile`  
