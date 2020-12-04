@@ -5,9 +5,7 @@
 * `/signup`
   * `SessionForm`   
 * `/channels`
-  * `channelMessages`
-* `/direcctMessages`
-  * `directMessages`
+  * `channelId`
 * `users`  
   * `/users/:userId`  
   * `Profile`  
