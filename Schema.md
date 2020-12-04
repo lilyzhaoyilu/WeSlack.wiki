@@ -23,12 +23,20 @@
 |---------------	|-----------	|--------------------------------	|
 | id            	| integer   	| not null, primary key          	|
 | channel_name          | text      	| not null                       	|
-| member_id        	| integer   	| not null, indexed, foreign key 	|
 | public        	| boolean   	|                                	|
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
 * `member_id` references `users`
 
+## `members`
+
+| column name   	| data type 	| details                        	|
+|---------------	|-----------	|--------------------------------	|
+| id        	        | integer   	| not null, indexed, primary key	|
+| channel_id        	| integer   	| not null, indexed, foreign key 	|
+| member_id        	| integer   	| not null, indexed, foreign key 	|
+* `member_id` references `users`
+* `channel_id` references `channels`
 
 ## `messages`
 note: single messages
