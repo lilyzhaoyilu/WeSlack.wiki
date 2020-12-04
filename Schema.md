@@ -18,39 +18,28 @@
 * index on `session_token, unique: true`
 
 ## `channels`
-note: channels are for channel messages
+
 | column name   	| data type 	| details                        	|
 |---------------	|-----------	|--------------------------------	|
 | id            	| integer   	| not null, primary key          	|
 | channel_name          | text      	| not null                       	|
-| message_id     	| integer   	| not null, indexed, foreign key, maybe[]| 
 | member_id        	| integer   	| not null, indexed, foreign key 	|
+| public        	| boolean   	|                                	|
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
 * `member_id` references `users`
 
-## `channel_messages`
-note: messages among users
-| column name   	| data type 	| details                        	|
-|---------------	|-----------	|--------------------------------	|
-| id            	| integer   	| not null, primary key, indexed        |
-| body          	| text      	| not null                       	|
-| author_id     	| integer   	| not null, indexed, foreign key 	| 
-| created_at    	| datetime  	| not null                       	|
-| updated_at    	| datetime  	| not null                       	|
-* index on `author_id` 
-* `author_id` references `users`
 
-
-## `direct_messages`
-note: messages among users
+## `messages`
+note: single messages
 | column name   	| data type 	| details                        	|
 |---------------	|-----------	|--------------------------------	|
 | id            	| integer   	| not null, primary key          	|
 | body          	| text      	| not null                       	|
 | author_id     	| integer   	| not null, indexed, foreign key 	| 
-| receiver_id     	| integer   	| not null, indexed, foreign keys, [] 	| 
+| channel_id     	| integer   	| not null, indexed, foreign key	| 
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
-* index on `author_id` and `receiver_id`
-* `author_id` and `receiver_id` refer to `users`
+* index on `author_id` and `channel_id`
+* `author_id` refers to `users`
+* `channel_id` refers to `channels`
