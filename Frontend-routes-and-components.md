@@ -6,6 +6,10 @@
   * `SessionForm`   
 * `/channels`
   * `channelId`
+* `/channels/:channelId`
+  * `MessageId`
+    * `MessageIndexItem`
+  * `MessageForm`
 * `users`  
   * `/users/:userId`  
   * `Profile`  
