@@ -5,11 +5,10 @@
 * `/signup`
   * `SessionForm`   
 * `/channels`
-  * `channelId`
+  * `channelIndex`
 * `/channels/:channelId`
-  * `MessageId`
+  * `MessageIndex`
     * `MessageIndexItem`
   * `MessageForm`
-* `users`  
-  * `/users/:userId`  
+* `users/:userId`  
   * `Profile`  
