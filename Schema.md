@@ -4,7 +4,6 @@
 | column name     	| data type 	| details                    	 |
 |-----------------	|-----------	|--------------------------- 	 |
 | id              	| integer   	| not null, primary key      	 |
-| email           	| string    	| not null, indexed, unique 	 |
 | username        	| string    	| not null, indexed, unique 	 |
 | displayed_name  	| string    	| indexed                   	 |
 | image_url      	| string    	| not null                   	 |
