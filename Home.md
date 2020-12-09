@@ -1,7 +1,7 @@
 Welcome to the WeSlack wiki!   
 WeSlack, a Slack clone, is a communication platform that supports different communication needs. Private messages, public/private channels, sharing media, search chat history...etc.
 
- **WeSlack Live (not yet)**
+ **[WeSlack Live Demo](https://weslackin.herokuapp.com/)**
 
 # Design Documents
 * [MVP List :pencil2:](https://github.com/lilyzhaoyilu/WeSlack/wiki/MVP-List)
