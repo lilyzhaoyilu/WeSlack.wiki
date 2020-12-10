@@ -14,7 +14,7 @@ WeSlack, a Slack clone, is a communication platform that supports different comm
 * Users can't use certain features without logging in
 
 
-#### 2. Channels(12/11/2020, 2 days) (CRUD on messages) :recycle: :woman_technologist:
+#### 2. Channels and Main Page(12/11/2020, 2 days)  :recycle: :woman_technologist:
 * Users send and see messages in a channel
 * Users can choose which channels to send messages to
 * all users in the channel will see the messages
