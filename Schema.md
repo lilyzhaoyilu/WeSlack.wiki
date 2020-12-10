@@ -20,11 +20,12 @@
 | column name   	| data type 	| details                        	|
 |---------------	|-----------	|--------------------------------	|
 | id            	| integer   	| not null, primary key          	|
-| channel_name          | text      	| not null                       	|
+| name          | text           	| not null, indexed, unique                       	|
 | public        	| boolean   	|                                	|
 | created_at    	| datetime  	| not null                       	|
 | updated_at    	| datetime  	| not null                       	|
-* `member_id` references `users`
+* index on `name, unique: true`
+
 
 ## `members`
 
