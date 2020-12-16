@@ -35,12 +35,12 @@ WeSlack, a Slack clone, is a communication platform that supports different comm
 
 
 
-#### 5. search channels and users (12/16/2020, 1 day):recycle:
+#### 5. search channels and users (12/16/2020, 1 day):recycle::woman_technologist:
 * search bar is available to search channels and users
 * then the current user can send messages to other users
 * then the current user can request join public channels and immediately join without refreshing the webpage
 * then the current user can request join private channels and... only have access until approval 
-#### 6. models for current user, current channel (show members):recycle:
+#### 6. models for current user, current channel (show members):recycle::woman_technologist:
 
 #### 7. Final UI & CSS & Touch Up, Production ReadMe (12/18/2020, 1 day)
 
