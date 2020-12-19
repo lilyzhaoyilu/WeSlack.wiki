@@ -4,7 +4,7 @@ WeSlack, a Slack clone, is a communication platform that supports different comm
 
  **[WeSlack Live Demo](https://weslackin.herokuapp.com/)**
 
-**Most of the info below is written as design documents, which means that they can be different than the actual webapp.**
+**Most of the info below is written as design documents, which means that they can be different from the actual webapp.**
 
 # Design Documents
 * [MVP List :pencil2:](https://github.com/lilyzhaoyilu/WeSlack/wiki/MVP-List)
