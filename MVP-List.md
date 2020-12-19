@@ -1,8 +1,6 @@
 WeSlack, a Slack clone, is a communication platform that supports different communication needs. Private messages, public/private channels, sharing media, search chat history...etc.   
 
 :heavy_check_mark: done
-:recycle: recent change
-:woman_technologist: working on
 
 ### MVP List
 
@@ -14,10 +12,11 @@ WeSlack, a Slack clone, is a communication platform that supports different comm
 * Users can't use certain features without logging in
 
 
-#### 2. Channels and Main Page(12/11/2020, 2 days)  :recycle: :heavy_check_mark:
+#### 2. Channels and Main Page(12/11/2020, 2 days)  :heavy_check_mark:
 * Users can choose which channels to send messages to
 * all users in the channel will see the messages
 * Different users have different access to different channels (channel access-controlled)
+* can create private/pubic channels
 * CSS
 
 #### 3. Messages and Direct Messages (12/13/2020, 2 days)(CRUD on messages):heavy_check_mark:
@@ -33,20 +32,20 @@ WeSlack, a Slack clone, is a communication platform that supports different comm
 * bonus: push notification with chrome (similar to ask permission to geo info?)
 * bonus: drop/drag media sharing
 
-
-
-#### 5. search channels and users (12/16/2020, 1 day):recycle::woman_technologist:
+#### 5. search channels and users (12/16/2020, 1 day):heavy_check_mark:
 * search bar is available to search channels and users
 * then the current user can send messages to other users
 * then the current user can request join public channels and immediately join without refreshing the webpage
 * then the current user can request join private channels and... only have access until approval 
-#### 6. models for current user, current channel (show members):recycle::woman_technologist:
 
-#### 7. Final UI & CSS & Touch Up, Production ReadMe (12/18/2020, 1 day)
+#### 6. Channel Details :heavy_check_mark:
+* shows which members are in the channel when clicking
 
-#### 8. Bonus if have time
-* Bonus: Search Messages
-* Bonus: chat with AI (Xiaobing?)
+#### 7. Channel Join & Leave :heavy_check_mark:
+* When on a channel's page, if the user has not joined the channel, the user will be asked if he/she wants to join
+  * if a public channel, the user will join immediately
+  * if a private channel, the user has to wait for permission
+* Users can leave the channel 
 
 
 
